@@ -7,3 +7,8 @@
 - Passport.js
 - Node
 - Redux
+
+# Technical Challenges
+- Security
+- AWS
+- Google Maps API
