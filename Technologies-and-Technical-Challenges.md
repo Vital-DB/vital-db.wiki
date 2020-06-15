@@ -1,4 +1,4 @@
-# Technologies and Technical Challenges
+## Technologies and Technical Challenges
 - MongoDB
 - Express
 - React
@@ -8,7 +8,7 @@
 - Node
 - Redux
 
-# Technical Challenges
+## Technical Challenges
 - Security
   - Securing our users' forms and medical information is our most critical priority.
 - AWS
