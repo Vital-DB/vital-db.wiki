@@ -6,4 +6,4 @@ We are interested in giving people and health professions an easier access to he
 
 ## Overview
 
-We will be using AWS, Google Maps API, and other technologies to let users have a easy access to all of their health information.  Will be able to upload images of their records and/or manually up to our site.  A dashboard with easy to read information readily available for users at all times.  Alerts for next checkup reminder, prescription info, prescription reminders, etc to make sure that the user knows when their health needs need to be met.
+We will be using ReCharts to let users have a easy access to all of their health information.  A dashboard with easy to read information readily available for users at all times.  A user can input their medical information and save it to their account and have charts display all the information back to them in an easy to read format.  Using MongoDB, Express, React and Node.js as the structure for the project.  You can input and keep track of information such as; blood pressure, weight, cholesterol levels, etc.  
